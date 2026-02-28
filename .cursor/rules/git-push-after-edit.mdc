@@ -1,0 +1,13 @@
+---
+description: 在本项目完成代码修改后自动提交并推送到 GitHub
+alwaysApply: true
+---
+
+# 修改代码后推送到 GitHub
+
+- 当你在本项目中完成代码修改后，执行以下步骤将更改推送到 GitHub：
+  1. 在项目根目录执行：`git add -A`
+  2. 执行：`git commit -m "简短描述本次修改"`
+  3. 执行：`git push`
+- 若用户未配置 GitHub 远程仓库，先提示用户按 README 或说明完成关联后再推送。
+- 提交信息应简洁中文或英文，概括本次改动内容。
