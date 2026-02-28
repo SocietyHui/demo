@@ -1,0 +1,181 @@
+{
+  "source": "O2OA",
+  "type": 1,
+  "userName": "赵中成",
+  "sourceBizCode": "fbb16895-733a-4694-939c-783d9278b7b22026-03",
+  "userCode": "YTSH138",
+  "details": [
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 70,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 20,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 20,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 5,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 70,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 20,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 20,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 5,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 100,
+      "invCode": "GDOSOS-1004",
+      "oldSku": "GDOSOS-1004",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    },
+    {
+      "boxNum": 1,
+      "venCode": "YXJJ",
+      "site": "US",
+      "qty": 10,
+      "invCode": "GDOSOS-1004",
+      "oldSku": "GDOSOS-1004",
+      "platformCode": "10001",
+      "storeCode": "10415",
+      "quarter": 0
+    }
+  ],
+  "ratios": [
+    {
+      "virtualPlatformCode": "1411",
+      "qty": 70,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 20,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 20,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 5,
+      "invCode": "GDOSOS-1002",
+      "oldSku": "GDOSOS-1002"
+    },
+    {
+      "virtualPlatformCode": "1411",
+      "qty": 70,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 20,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 20,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 5,
+      "invCode": "GDOSOS-1003",
+      "oldSku": "GDOSOS-1003"
+    },
+    {
+      "virtualPlatformCode": "1411",
+      "qty": 100,
+      "invCode": "GDOSOS-1004",
+      "oldSku": "GDOSOS-1004"
+    },
+    {
+      "virtualPlatformCode": "1410",
+      "qty": 10,
+      "invCode": "GDOSOS-1004",
+      "oldSku": "GDOSOS-1004"
+    }
+  ]
+}
