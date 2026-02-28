@@ -1,0 +1,11 @@
+# 应用名称
+spring:
+  application:
+    name: demo
+
+# 服务端口（默认 8080）
+server:
+  port: 8080
+
+# 可选：开发环境关闭 Thymeleaf 缓存等
+# spring.thymeleaf.cache: false

@@ -1,0 +1,28 @@
+# Maven
+target/
+pom.xml.tag
+pom.releaseBackup
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Spring Boot
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 本地配置（如有敏感信息可放这里）
+# application-local.yml
