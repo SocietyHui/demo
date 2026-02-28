@@ -31,3 +31,5 @@ git push -u origin main
 已为本项目添加 Cursor 规则：**当 AI 在本项目中修改代码并完成后，会自动执行 `git add`、`git commit`、`git push`**，把本次改动推送到 GitHub。
 
 你只需完成上面“二”中的关联与首次推送，之后由 AI 改动的代码会在对话里顺带完成提交与推送。
+
+test
